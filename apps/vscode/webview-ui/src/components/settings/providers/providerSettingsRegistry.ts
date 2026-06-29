@@ -97,6 +97,9 @@ const GENERIC_PROVIDER_PRESENTATION_OVERRIDES: Record<string, GenericProviderPre
 		signupUrl: "https://wandb.ai",
 	},
 	xiaomi: {},
+	tencent: {
+		signupUrl: "https://cloud.tencent.com/document/product/1823/130050",
+	},
 	"zai-coding-plan": {},
 }
 
@@ -153,6 +156,7 @@ const FALLBACK_GENERIC_PROVIDER_NAMES = {
 	mistral: "Mistral",
 	nousResearch: "NousResearch",
 	poolside: "Poolside",
+	tencent: "Tencent TokenHub",
 	together: "Together",
 	v0: "Vercel v0",
 	wandb: "W&B",
